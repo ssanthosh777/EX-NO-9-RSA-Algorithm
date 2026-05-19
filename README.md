@@ -1,5 +1,8 @@
 # EX-NO-9-RSA-Algorithm
-
+```
+NAME: SANTHOSH S
+REG.NO: 212224100052
+```
 ## AIM:
 To Implement RSA Encryption Algorithm in Cryptography
 
@@ -36,7 +39,7 @@ Step 5: **Security Foundation
 The security of RSA relies on the difficulty of factoring large numbers; thus, choosing sufficiently large prime numbers for \( p \) and \( q \) is crucial for security.
 
 ## Program:
-```
+```c
 #include <stdio.h>
 #include <math.h>
 int gcd(int a, int b) {
@@ -114,9 +117,9 @@ int main() {
 ```
 
 ## Output:
-<img width="1639" height="894" alt="image" src="https://github.com/user-attachments/assets/3f18512c-b4a9-4c73-abd2-abdd495203ac" />
+<img width="743" height="258" alt="Screenshot 2026-05-19 142829" src="https://github.com/user-attachments/assets/905d8650-34c0-4d4c-a20d-62a0f6e0263f" />
 
 
 
 ## Result:
- The program is executed successfully.
+ The program is executed successfully and the output is viewed.
